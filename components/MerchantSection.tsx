@@ -1,5 +1,6 @@
 import React from 'react';
 import { BarChart3, Store, QrCode, Smartphone } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const MerchantSection: React.FC = () => {
   return (
@@ -40,9 +41,9 @@ const MerchantSection: React.FC = () => {
             </div>
 
             <div className="mt-10">
-              <button className="bg-tara-secondary text-tara-dark px-8 py-3 rounded-xl font-bold hover:bg-amber-400 transition-colors">
+              <Link to="/partner" className="inline-block bg-tara-secondary text-tara-dark px-8 py-3 rounded-xl font-bold hover:bg-amber-400 transition-colors">
                 Become a Partner Merchant
-              </button>
+              </Link>
             </div>
           </div>
 

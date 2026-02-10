@@ -58,9 +58,9 @@ const Navbar: React.FC = () => {
             <Link to="/rewards" className="text-gray-600 hover:text-tara-primary font-medium transition-colors">
               Rewards
             </Link>
-            <button className="bg-tara-primary text-white px-6 py-2.5 rounded-full font-semibold hover:bg-teal-800 transition-all shadow-lg shadow-teal-700/20">
+            <Link to="/download" className="bg-tara-primary text-white px-6 py-2.5 rounded-full font-semibold hover:bg-teal-800 transition-all shadow-lg shadow-teal-700/20">
               Download App
-            </button>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -106,9 +106,9 @@ const Navbar: React.FC = () => {
               Rewards
             </Link>
             <div className="pt-4">
-              <button className="w-full bg-tara-primary text-white px-6 py-3 rounded-xl font-semibold hover:bg-teal-800 transition-colors">
+              <Link to="/download" className="block text-center w-full bg-tara-primary text-white px-6 py-3 rounded-xl font-semibold hover:bg-teal-800 transition-colors">
                 Download App
-              </button>
+              </Link>
             </div>
           </div>
         </div>

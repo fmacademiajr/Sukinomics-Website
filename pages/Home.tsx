@@ -3,6 +3,7 @@ import Hero from '../components/Hero';
 import Features from '../components/Features';
 import Tiers from '../components/Tiers';
 import MerchantSection from '../components/MerchantSection';
+import { Link } from 'react-router-dom';
 
 const Home: React.FC = () => {
   return (
@@ -20,12 +21,12 @@ const Home: React.FC = () => {
             Whether you're a shopper looking for rewards or a business looking to grow, Sukinomics is your partner in progress.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <button className="bg-white text-teal-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition-colors shadow-lg">
+            <Link to="/download" className="bg-white text-teal-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition-colors shadow-lg">
               Download App
-            </button>
-            <button className="bg-teal-700 border border-teal-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-teal-600 transition-colors">
+            </Link>
+            <Link to="/partner" className="bg-teal-700 border border-teal-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-teal-600 transition-colors">
               Register Business
-            </button>
+            </Link>
           </div>
         </div>
       </section>

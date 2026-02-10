@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Smartphone, ShieldCheck } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Hero: React.FC = () => {
   return (
@@ -27,13 +28,13 @@ const Hero: React.FC = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-            <button className="flex items-center justify-center gap-2 bg-tara-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-teal-800 transition-all shadow-xl shadow-teal-700/20 transform hover:-translate-y-1">
+            <Link to="/download" className="flex items-center justify-center gap-2 bg-tara-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-teal-800 transition-all shadow-xl shadow-teal-700/20 transform hover:-translate-y-1">
               Start Earning
               <ArrowRight className="w-5 h-5" />
-            </button>
-            <button className="flex items-center justify-center gap-2 bg-white text-gray-700 border border-gray-200 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-50 transition-all">
+            </Link>
+            <Link to="/partner" className="flex items-center justify-center gap-2 bg-white text-gray-700 border border-gray-200 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-50 transition-all">
               Partner with Us
-            </button>
+            </Link>
           </div>
           
           <div className="mt-10 flex items-center justify-center lg:justify-start gap-6 text-sm text-gray-500 font-medium">
